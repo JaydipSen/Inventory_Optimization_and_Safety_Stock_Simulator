@@ -1,5 +1,7 @@
 streamlit
-numpy 
+numpy
 pandas
-plotly 
-statistics 
+matplotlib
+plotly
+statsmodels
+openai 
