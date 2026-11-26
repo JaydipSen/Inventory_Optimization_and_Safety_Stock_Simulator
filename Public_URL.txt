@@ -1,0 +1,2 @@
+The streamlit cloud deployment at:
+https://inventoryoptimizationandsafetystocksimulator-8ugdora3tvkzgz7d9.streamlit.app/
